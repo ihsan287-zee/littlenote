@@ -1,0 +1,74 @@
+.wrapper{
+    padding: 20px;
+    height: 1100px;
+    background: #D4D4D4;
+}
+.note{
+    margin-left: 400px;
+    margin-bottom: 5px;
+    color: rgb(77, 33, 1);
+}
+.square{
+    height: 250px;
+    width: 30%;
+    background: rgb(33, 33, 248); 
+    padding: 20px;
+    color: #fff;
+    margin-left: 400px;
+}
+.square p{
+    font-size: 20px;
+    font-family: cursive;
+} 
+.todo{
+    height: 250px;
+    width: 30%;
+    background: teal;
+    padding: 20px;
+    color: #fff;
+    margin-left: 400px;
+    margin-top: 10px;
+}
+.todo p{
+    font-size: 20px;
+    font-family: cursive;
+} 
+.tuts{
+    height: 250px;
+    width: 30%;
+    background: plum;
+    padding: 20px;
+    color: #fff;
+    margin-left: 400px;
+    margin-top: 10px;
+}
+.tuts p{
+    font-size: 20px;
+    font-family: cursive;
+} 
+
+
+@media screen and (max-width:600px){
+    .wrapper{
+        height: 1500px;
+        /* width: 60%; */
+    }
+    .note{
+        margin-left: 70px;
+    }
+    .square{
+        height: 400px;
+        width: 50%;
+        margin-left: 70px;
+    }
+    .todo{
+        height: 400px;
+        width: 50%;
+        margin-left: 70px;
+    }
+    .tuts{
+        height: 400px;
+        width: 50%;
+        margin-left: 70px;
+    }
+}
